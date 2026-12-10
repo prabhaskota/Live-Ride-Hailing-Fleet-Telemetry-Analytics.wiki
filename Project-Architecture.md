@@ -1,6 +1,4 @@
-## Architecture
-
-### Data Pipeline Flow
+# Data Pipeline Flow
 
 ```text
 [samples.nyctaxi.trips]
