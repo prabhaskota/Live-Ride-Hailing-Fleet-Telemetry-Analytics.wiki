@@ -1,3 +1,8 @@
+## Architecture
+
+### Data Pipeline Flow
+
+```text
 [samples.nyctaxi.trips]
         │
         ▼ (Simulated Micro-Batch Ingestion)
