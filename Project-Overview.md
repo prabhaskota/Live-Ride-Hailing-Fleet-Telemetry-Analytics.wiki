@@ -1,3 +1,3 @@
-The Live Ride-Hailing & Fleet Telemetry Analytics project is an end-to-end Analytics Engineering (ELT) pipeline built with dbt Core and Databricks Free Edition.
+The Live Ride-Hailing & Fleet Telemetry Analytics project is an end-to-end ELT pipeline built with dbt and Databricks Free Edition.
 
 It simulates how a modern ride-hailing platform (like Uber or Lyft) ingests continuous micro-batches of trip GPS/fare logs alongside changing driver vehicle profiles, cleans and validates the data, tracks historical fleet changes, and produces BI-ready star schema tables for operations, finance, and safety teams.
